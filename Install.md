@@ -1,4 +1,5 @@
-Install:
+
+git clone https://github.com/sanchezjuanmanuel93/fox.git
 
 Clonar el repositorio en el disco D:\
 
